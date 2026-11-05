@@ -1,2 +1,2 @@
 # portfolio
-Portfolio de Ny Aritiana Miratia — futur data analyst
+Portfolio de Ny Aritiana Miratia — futur développeur web IA
