@@ -1,2 +1,2 @@
 # portfolio
-Portfolio de Ny Aritiana Miratia — futur développeur web IA
+Portfolio de Ny Aritiana Miratia, développeur web junior
